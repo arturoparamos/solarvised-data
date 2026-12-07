@@ -1,5 +1,13 @@
 # Cambios del catálogo
 
+## 2026-12-07 (revisión semanal)
+- Imagina Energía Plan Solar: energía 0,119 → 0,129 €/kWh (promoción del 20 %; sin promoción 0,148 → 0,162); potencia punta 0,136 → 0,142 €/kW·día (web oficial, 07/12/2026).
+- Endesa Solar Plus & Batería Virtual: cuota de batería virtual 2 → 0 €/mes (la ficha oficial la indica gratuita); energía sin cambios (precio base 0,1849 €/kWh; la web muestra 0,16641 con un 10 % de descuento).
+- TotalEnergies A Tu Aire Siempre Solar: energía 0,1199 → 0,160 €/kWh; potencia 0,0945 → 0,094 €/kW·día (Roams 02/12/2026; Selectra 18/11 seguía en 0,1199, pendiente de confirmación oficial).
+- TotalEnergies A Tu Aire Programa Tu Ahorro Autoconsumo: energía 0,1835/0,1139/0,0861 → 0,224/0,154/0,126 €/kWh (Roams 02/12/2026, pendiente de confirmación oficial).
+- Sin cambios de precio, verificadas: Repsol Solar Precio Fijo y Solar con Batería Virtual (página oficial, 17/11/2026), Octopus Solar (Selectra 18/11 y Roams 01/12/2026), Naturgy Tarifa Por Uso y Tarifa Noche (Selectra 18/11/2026), Yoigo Tarifa Fija Solar y Gana Energía 24 horas (Roams 02/12/2026).
+- Sin ofertas nuevas: no se han encontrado ofertas competitivas con precios completos y fiables.
+
 ## 2026-11-26
 - Gana Energía Tarifa 24 horas Autoconsumo: compensación simplificada → batería virtual (Monedero Virtual, gratis el primer año, después ~2,13 €/mes); precios sin cambios.
 - Notas de las ofertas con batería virtual: añadida la caducidad del saldo y dónde se puede usar.

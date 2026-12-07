@@ -8,11 +8,11 @@ y por eso no pueden entrar en el catálogo.
 
 | id | Energía €/kWh | Potencia €/kW·día (P1/P2) | Excedente €/kWh | Cuota BV €/mes | Caducidad del saldo |
 |---|---|---|---|---|---|
-| `imagina-plan-solar` | 0,119 promo (0,148 sin promo) | 0,136 / 0,086 | 0,04 | 0 | No caduca |
+| `imagina-plan-solar` | 0,129 promo (0,162 sin promo) | 0,142 / 0,086 | 0,04 | 0 | No caduca |
 | `repsol-solar-bv` | 0,1299 | 0,090137 / 0,090137 | 0,06 | 1,99 | Sin caducidad; 1 año tras la baja |
 | `naturgy-por-uso` | 0,148 | 0,123 / 0,0616 | 0,06 | 0 | 5 años |
 | `gana-24h-autoconsumo` | 0,149 | 0,099 / 0,099 | 0,06 | 0 el 1.er año, luego ~2,13 | No indicada |
-| `endesa-solar-plus` | 0,1849 (0,171957 1.er año) | 0,093666 / 0,093666 | 0,06 | 2 | No caduca; solo el mismo CUPS |
+| `endesa-solar-plus` | 0,1849 (0,16641 con 10 % dto.) | 0,093666 / 0,093666 | 0,06 | 0 | No caduca; solo el mismo CUPS |
 | `naturgy-noche-bv` | 0,218 / 0,145 / 0,110 | 0,123 / 0,0616 | 0,06 | 0 | 5 años |
 | `octopus-solar` | 0,254 / 0,187 / 0,156 | 0,12 / 0,12 | 0,04 (0,07 si instaló Octopus) | 0 | No caduca |
 

@@ -1,6 +1,6 @@
 {
- "version": "2026-12-07",
- "updated": "2026-12-07",
+ "version": "2026-12-14",
+ "updated": "2026-12-14",
  "note": "Catálogo central de ofertas de luz 2.0TD con autoconsumo (precios sin impuestos). Lo descargan todas las instalaciones de SolarVised cada día.",
  "offers": [
   {
@@ -200,6 +200,24 @@
    "notes": "Batería virtual solar gratuita. Precios de Selectra (18/11/2026); coinciden con Roams (12/11/2026, 'Tarifa Solar' de Naturgy: 0,218/0,145/0,110, potencia 0,123/0,062). Sin fuente oficial accesible. Saldo caduca a los 5 años; aplicable a luz y gas del mismo titular.",
    "source_url": "https://selectra.es/autoconsumo/tarifas/mejor",
    "prices_date": "2026-11-18"
+  },
+  {
+   "id": "niba-zen-solar",
+   "company": "niba",
+   "name": "niba Zen (autoconsumo)",
+   "energy_kind": "fixed",
+   "e1": 0.147,
+   "e2": 0.147,
+   "e3": 0.147,
+   "p1": 0.099,
+   "p2": 0.099,
+   "surplus_mode": "simplificada",
+   "surplus_price": 0.06,
+   "surplus_fee": 0,
+   "monthly_fee": 0,
+   "notes": "Sin batería virtual publicada; compensación simplificada a precio fijo 0,06 €/kWh (también disponible indexada a mercado). Energía y potencia de Selectra (16/11/2026); excedentes de iacompara (02/12/2026) y Roams (niba Solar, 15/06/2026). Sin fuente oficial accesible: confirmar con la comercializadora.",
+   "source_url": "https://selectra.es/energia/companias/niba/tarifas",
+   "prices_date": "2026-11-16"
   }
  ]
 }

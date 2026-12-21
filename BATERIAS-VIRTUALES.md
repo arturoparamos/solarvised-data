@@ -14,7 +14,7 @@ y por eso no pueden entrar en el catálogo.
 | `gana-24h-autoconsumo` | 0,149 | 0,099 / 0,099 | 0,06 | 0 el 1.er año, luego ~2,13 | No indicada |
 | `endesa-solar-plus` | 0,1849 (0,16641 con 10 % dto.) | 0,093666 / 0,093666 | 0,06 | 0 | No caduca; solo el mismo CUPS |
 | `naturgy-noche-bv` | 0,218 / 0,145 / 0,110 | 0,123 / 0,0616 | 0,06 | 0 | 5 años |
-| `octopus-solar` | 0,254 / 0,187 / 0,156 | 0,12 / 0,12 | 0,04 (0,07 si instaló Octopus) | 0 | No caduca |
+| `octopus-solar` | 0,244 / 0,177 / 0,146 | 0,12 / 0,12 | 0,035 (0,07 si instaló Octopus) | 0 | No caduca |
 
 ## 2. Fuera del catálogo
 

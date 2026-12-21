@@ -1,5 +1,11 @@
 # Cambios del catálogo
 
+## 2026-12-21 (revisión semanal)
+- Octopus Solar: energía 0,254/0,187/0,156 → 0,244/0,177/0,146 €/kWh; excedentes 0,04 → 0,035 €/kWh; potencia sin cambios (Roams, ficha 15/12/2026 y comparativa 18/12/2026; Selectra 18/11 seguía con los precios anteriores; sin fuente oficial accesible).
+- Sin cambios de precio, verificadas: Endesa Solar Plus & Batería Virtual (web oficial, actualización 15/10/2026), Repsol Solar Precio Fijo y Solar con Batería Virtual (página oficial de tarifas, 17/11/2026), Imagina Plan Solar (web oficial), TotalEnergies A Tu Aire Siempre Solar y Programa Tu Ahorro, Yoigo Tarifa Fija Solar, Gana Energía 24 horas y Naturgy Tarifa Noche (Roams 18/12/2026), niba Zen (Selectra 16/12/2026).
+- Naturgy Tarifa Por Uso: sin cambios; la fuente con precios completos más reciente sigue siendo Selectra (18/11/2026), Alianza Energética (07/12/2026) confirma energía y excedentes.
+- Sin ofertas nuevas: no se han encontrado ofertas competitivas con precios completos y fiables (Factor Energía y Plenitude solo con fichas desfasadas o con impuestos; Nordy sin precio de potencia).
+
 ## 2026-12-14 (revisión semanal)
 - Nueva: niba Zen (autoconsumo): 0,147 €/kWh precio único, potencia 0,099 €/kW·día, excedentes 0,06 €/kWh compensación simplificada (Selectra 16/11/2026; excedentes según iacompara 02/12/2026).
 - Sin cambios de precio, verificadas: Endesa Solar Plus & Batería Virtual (web oficial, actualización 15/10/2026; sigue mostrando 0,16641 €/kWh con descuento sobre el precio base 0,1849), Repsol Solar Precio Fijo y Solar con Batería Virtual (página oficial de tarifas), Imagina Plan Solar (web oficial, promoción 0,129 €/kWh vigente), Octopus Solar (Selectra 18/11 y Roams 01/12/2026), Naturgy Tarifa Por Uso y Tarifa Noche (Selectra 18/11/2026), TotalEnergies A Tu Aire Siempre Solar y Programa Tu Ahorro, Yoigo Tarifa Fija Solar y Gana Energía 24 horas (Roams 02/12/2026).
